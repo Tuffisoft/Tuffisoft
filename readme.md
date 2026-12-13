@@ -1,13 +1,13 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-light.png">
-  <img src="assets/logo-dark.png" alt="Studio Fi" width="220">
+  <source media="(prefers-color-scheme: light)" srcset="assets/logo-dark.png">
+  <img src="assets/logo-light.png" alt="Studio Fi" width="220">
 </picture>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1500&color=B75000&center=true&vCenter=true&width=600&lines=npm+run+build+%26%26+npm+run+ship;Next.js+%2B+Prisma+%2B+Neon;Irish+dev+in+Detmold%2C+Germany" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1500&color=B75000&center=true&vCenter=true&width=600&lines=npm+run+build+%26%26+npm+run+ship;Next.js+%2B+Prisma+%2B+Neon;Irish+dev+in+Detmold%2C+Germany" alt="Typing intro" width="100%" />
 
 </div>
 
@@ -21,6 +21,9 @@ const fi = {
   role: "Full-stack developer",
   building: ["websites", "shops", "booking systems", "internal tools"],
   currentStack: ["Next.js", "React", "TypeScript", "Prisma", "Neon", "Motion"],
+  exploring: ["AI-assisted dev", "scroll-driven animation", "reusable design systems"],
+  offKeyboard: ["football coaching", "art & exhibitions", "hiking with the family"],
+  funFact: "double knot, always",
 } as const;
 ```
 
